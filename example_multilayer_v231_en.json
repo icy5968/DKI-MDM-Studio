@@ -1,0 +1,3210 @@
+{
+  "version": 2,
+  "name": "Endovascular BCI · multilayer timescale demo (hypothetical)",
+  "domains": [
+    {
+      "id": "G",
+      "name": "Medical goals",
+      "elements": [
+        {
+          "id": "g1",
+          "name": "Assistive communication and control"
+        },
+        {
+          "id": "g2",
+          "name": "Implant safety and vascular patency"
+        },
+        {
+          "id": "g3",
+          "name": "Long-term signal reliability"
+        },
+        {
+          "id": "g4",
+          "name": "Clinical function and quality of life"
+        }
+      ]
+    },
+    {
+      "id": "N",
+      "name": "Neural and vascular physiology",
+      "elements": [
+        {
+          "id": "n1",
+          "name": "Motor intention network"
+        },
+        {
+          "id": "n2",
+          "name": "Neural sources and local electric fields"
+        },
+        {
+          "id": "n3",
+          "name": "Cerebral venous anatomy"
+        },
+        {
+          "id": "n4",
+          "name": "Venous flow and wall mechanics"
+        },
+        {
+          "id": "n5",
+          "name": "Thrombus and endothelial response"
+        },
+        {
+          "id": "n6",
+          "name": "Chronic tissue–electrode interface"
+        }
+      ]
+    },
+    {
+      "id": "V",
+      "name": "Observables",
+      "elements": [
+        {
+          "id": "v1",
+          "name": "Endovascular neural signals"
+        },
+        {
+          "id": "v2",
+          "name": "Vascular imaging and geometry"
+        },
+        {
+          "id": "v3",
+          "name": "Vascular patency and blood flow"
+        },
+        {
+          "id": "v4",
+          "name": "Electrode impedance and signal drift"
+        },
+        {
+          "id": "v5",
+          "name": "Tissue response and safety metrics"
+        },
+        {
+          "id": "v6",
+          "name": "Task performance and patient reports"
+        }
+      ]
+    },
+    {
+      "id": "T",
+      "name": "Devices and technology",
+      "elements": [
+        {
+          "id": "t1",
+          "name": "Stent and supporting structure"
+        },
+        {
+          "id": "t2",
+          "name": "Flexible electrode array"
+        },
+        {
+          "id": "t3",
+          "name": "Insulation, encapsulation and interconnects"
+        },
+        {
+          "id": "t4",
+          "name": "Catheter compatibility and delivery system"
+        },
+        {
+          "id": "t5",
+          "name": "Acquisition circuits and telemetry"
+        }
+      ]
+    },
+    {
+      "id": "M",
+      "name": "Models and algorithms",
+      "elements": [
+        {
+          "id": "m1",
+          "name": "Neural source and field forward model"
+        },
+        {
+          "id": "m2",
+          "name": "Flow and structural mechanics model"
+        },
+        {
+          "id": "m3",
+          "name": "Biointerface and aging model"
+        },
+        {
+          "id": "m4",
+          "name": "State estimation and intention decoding"
+        },
+        {
+          "id": "m5",
+          "name": "Risk and reliability model"
+        }
+      ]
+    },
+    {
+      "id": "P",
+      "name": "Research process",
+      "elements": [
+        {
+          "id": "p1",
+          "name": "Clinical requirements and imaging planning"
+        },
+        {
+          "id": "p2",
+          "name": "In vitro and bench validation"
+        },
+        {
+          "id": "p3",
+          "name": "Preclinical biosafety evaluation"
+        },
+        {
+          "id": "p4",
+          "name": "Clinical study and ethics review"
+        },
+        {
+          "id": "p5",
+          "name": "Long-term follow-up and functional evaluation"
+        }
+      ]
+    },
+    {
+      "id": "O",
+      "name": "Research organization",
+      "elements": [
+        {
+          "id": "o1",
+          "name": "Neurointervention and clinical team"
+        },
+        {
+          "id": "o2",
+          "name": "Neuroscience and imaging team"
+        },
+        {
+          "id": "o3",
+          "name": "Materials, mechanics and device team"
+        },
+        {
+          "id": "o4",
+          "name": "Modeling, algorithms and systems team"
+        },
+        {
+          "id": "o5",
+          "name": "Clinical statistics and ethics team"
+        }
+      ]
+    }
+  ],
+  "experts": [
+    {
+      "id": "a",
+      "name": "Neurointerventional physician",
+      "capacity": 18,
+      "profile": "Hypothetical role; not an actual professional credential.",
+      "evidence": "Illustrative ratings; real assessments require results, joint practice and expert confirmation."
+    },
+    {
+      "id": "b",
+      "name": "Neuroscientist",
+      "capacity": 16,
+      "profile": "Hypothetical role; not an actual professional credential.",
+      "evidence": "Illustrative ratings; real assessments require results, joint practice and expert confirmation."
+    },
+    {
+      "id": "c",
+      "name": "Neuroimaging expert",
+      "capacity": 14,
+      "profile": "Hypothetical role; not an actual professional credential.",
+      "evidence": "Illustrative ratings; real assessments require results, joint practice and expert confirmation."
+    },
+    {
+      "id": "d",
+      "name": "Vascular biology expert",
+      "capacity": 16,
+      "profile": "Hypothetical role; not an actual professional credential.",
+      "evidence": "Illustrative ratings; real assessments require results, joint practice and expert confirmation."
+    },
+    {
+      "id": "e",
+      "name": "Materials and mechanics expert",
+      "capacity": 20,
+      "profile": "Hypothetical role; not an actual professional credential.",
+      "evidence": "Illustrative ratings; real assessments require results, joint practice and expert confirmation."
+    },
+    {
+      "id": "f",
+      "name": "Device engineer",
+      "capacity": 24,
+      "profile": "Hypothetical role; not an actual professional credential.",
+      "evidence": "Illustrative ratings; real assessments require results, joint practice and expert confirmation."
+    },
+    {
+      "id": "g",
+      "name": "Algorithms and electronics expert",
+      "capacity": 18,
+      "profile": "Hypothetical role; not an actual professional credential.",
+      "evidence": "Illustrative ratings; real assessments require results, joint practice and expert confirmation."
+    },
+    {
+      "id": "h",
+      "name": "Biomedical interface specialist",
+      "capacity": 24,
+      "profile": "Hypothetical role; not an actual professional credential.",
+      "evidence": "Illustrative ratings; real assessments require results, joint practice and expert confirmation."
+    },
+    {
+      "id": "i",
+      "name": "Systems scientist",
+      "capacity": 22,
+      "profile": "Hypothetical role; not an actual professional credential.",
+      "evidence": "Illustrative ratings; real assessments require results, joint practice and expert confirmation."
+    },
+    {
+      "id": "j",
+      "name": "Clinical statistics and ethics expert",
+      "capacity": 16,
+      "profile": "Hypothetical role; not an actual professional credential.",
+      "evidence": "Illustrative ratings; real assessments require results, joint practice and expert confirmation."
+    }
+  ],
+  "stages": [
+    {
+      "id": "s1",
+      "name": "01 Requirements and System Modeling",
+      "M": {
+        "g4|g1": 3,
+        "g4|g2": 3,
+        "g4|g3": 2,
+        "g3|g2": 2,
+        "n2|n1": 3,
+        "n4|n3": 3,
+        "n5|n4": 3,
+        "n6|n5": 3,
+        "n4|n5": 2,
+        "v1|v4": 2,
+        "v3|v2": 2,
+        "v4|v5": 2,
+        "t2|t1": 3,
+        "t1|t2": 2,
+        "t3|t2": 3,
+        "t4|t1": 3,
+        "t1|t4": 3,
+        "t5|t3": 3,
+        "m4|m1": 3,
+        "m4|m3": 2,
+        "m5|m2": 3,
+        "m5|m3": 3,
+        "p2|p1": 3,
+        "p3|p2": 3,
+        "p4|p3": 3,
+        "p5|p4": 3,
+        "p2|p3": 2,
+        "p1|p5": 2,
+        "o1|o2": 2,
+        "o3|o1": 3,
+        "o4|o2": 3,
+        "o4|o3": 3,
+        "o5|o1": 3,
+        "n1|g1": 3,
+        "n3|g2": 2,
+        "v1|n2": 3,
+        "v2|n3": 3,
+        "v3|n4": 3,
+        "v4|n6": 3,
+        "v5|n5": 3,
+        "v6|g1": 3,
+        "v6|g4": 3,
+        "t1|n3": 3,
+        "t1|n4": 3,
+        "t1|g2": 3,
+        "t1|v2": 3,
+        "t2|v1": 3,
+        "t2|n2": 3,
+        "t2|n6": 2,
+        "t3|n5": 3,
+        "t3|n6": 3,
+        "t4|n3": 3,
+        "t4|v2": 3,
+        "t5|v1": 3,
+        "t5|g3": 3,
+        "n4|t1": 3,
+        "n5|t1": 3,
+        "n5|t3": 3,
+        "n6|t2": 3,
+        "n6|t3": 3,
+        "v1|t2": 3,
+        "v1|t5": 3,
+        "v4|t2": 3,
+        "v4|t3": 3,
+        "m1|n2": 3,
+        "m1|v2": 3,
+        "m1|t2": 3,
+        "m2|n3": 3,
+        "m2|n4": 3,
+        "m2|t1": 3,
+        "m2|v3": 2,
+        "m3|n5": 3,
+        "m3|n6": 3,
+        "m3|v4": 3,
+        "m4|v1": 3,
+        "m4|v6": 3,
+        "m4|t5": 2,
+        "m5|g2": 3,
+        "m5|v3": 3,
+        "m5|v5": 3,
+        "m5|v4": 2,
+        "t1|m2": 3,
+        "t2|m1": 3,
+        "t3|m3": 3,
+        "g2|m5": 3,
+        "g2|v3": 3,
+        "g2|v5": 3,
+        "g3|v4": 3,
+        "g3|m3": 3,
+        "g4|v6": 3,
+        "g4|m4": 3,
+        "p1|g1": 3,
+        "p1|g2": 3,
+        "p1|n3": 3,
+        "p1|v2": 3,
+        "p1|o1": 3,
+        "p1|o2": 2,
+        "p2|t1": 3,
+        "p2|t2": 3,
+        "p2|t3": 3,
+        "p2|t4": 3,
+        "p2|t5": 3,
+        "p2|m1": 3,
+        "p2|m2": 3,
+        "p2|o3": 3,
+        "p3|n5": 3,
+        "p3|m5": 3,
+        "p3|g2": 3,
+        "p3|o3": 3,
+        "p3|t1": 3,
+        "p3|t3": 3,
+        "p3|v5": 3,
+        "p4|g2": 3,
+        "p4|m5": 3,
+        "p4|o1": 3,
+        "p4|o5": 3,
+        "p4|t4": 3,
+        "p4|m4": 2,
+        "p5|v3": 3,
+        "p5|v4": 3,
+        "p5|v6": 3,
+        "p5|g4": 3,
+        "p5|o1": 3,
+        "p5|o5": 3,
+        "p5|m4": 2,
+        "t1|p2": 2,
+        "t1|p3": 2,
+        "t3|p3": 2,
+        "m3|p3": 2,
+        "m3|p5": 2,
+        "m4|p5": 2,
+        "g4|p5": 3,
+        "o1|p4": 3,
+        "o3|p2": 2,
+        "o4|m1": 2,
+        "o4|m4": 2,
+        "o5|p4": 3,
+        "o5|p5": 3
+      },
+      "K": {
+        "t1|m2": 2,
+        "t2|m1": 2,
+        "t3|n5": 2,
+        "p2|t4": 2,
+        "m4|v1": 2,
+        "t3|m3": 2,
+        "n1|g1": 3,
+        "t1|n3": 3,
+        "m1|n2": 3,
+        "m2|n4": 3,
+        "p1|g2": 3,
+        "t2|v1": 3
+      },
+      "C": {
+        "n1|g1|a": 3,
+        "n1|g1|b": 3,
+        "n1|g1|h": 3,
+        "n1|g1|i": 2,
+        "t1|n3|a": 3,
+        "t1|n3|c": 3,
+        "t1|n3|e": 3,
+        "t1|n3|f": 2,
+        "t1|n3|h": 2,
+        "m1|n2|b": 3,
+        "m1|n2|c": 2,
+        "m1|n2|g": 2,
+        "m1|n2|i": 3,
+        "m2|n4|a": 2,
+        "m2|n4|e": 3,
+        "m2|n4|i": 3,
+        "m2|n4|h": 2,
+        "p1|g2|a": 3,
+        "p1|g2|d": 3,
+        "p1|g2|j": 3,
+        "p1|g2|h": 2,
+        "p1|g2|i": 2,
+        "t2|v1|b": 2,
+        "t2|v1|f": 3,
+        "t2|v1|g": 2,
+        "t2|v1|h": 3,
+        "t1|m2|a": 2,
+        "t1|m2|e": 3,
+        "t1|m2|f": 3,
+        "t1|m2|i": 2,
+        "t2|m1|b": 3,
+        "t2|m1|f": 3,
+        "t2|m1|g": 3,
+        "t2|m1|i": 3,
+        "t3|n5|d": 3,
+        "t3|n5|e": 3,
+        "t3|n5|f": 3,
+        "t3|n5|h": 2,
+        "p2|t4|a": 3,
+        "p2|t4|e": 2,
+        "p2|t4|f": 3,
+        "p2|t4|h": 3,
+        "m4|v1|b": 3,
+        "m4|v1|g": 3,
+        "m4|v1|i": 2,
+        "m4|v1|h": 2,
+        "t3|m3|d": 3,
+        "t3|m3|e": 3,
+        "t3|m3|f": 3,
+        "t3|m3|i": 2
+      },
+      "R": {
+        "n1|g1|a": 4,
+        "n1|g1|b": 6,
+        "n1|g1|h": 4,
+        "n1|g1|i": 3,
+        "t1|n3|a": 4,
+        "t1|n3|c": 6,
+        "t1|n3|e": 4,
+        "t1|n3|f": 3,
+        "t1|n3|h": 3,
+        "m1|n2|b": 6,
+        "m1|n2|c": 3,
+        "m1|n2|g": 3,
+        "m1|n2|i": 6,
+        "m2|n4|a": 2,
+        "m2|n4|e": 6,
+        "m2|n4|i": 5,
+        "m2|n4|h": 3,
+        "p1|g2|a": 5,
+        "p1|g2|d": 4,
+        "p1|g2|j": 5,
+        "p1|g2|h": 3,
+        "p1|g2|i": 2,
+        "t2|v1|b": 3,
+        "t2|v1|f": 7,
+        "t2|v1|g": 3,
+        "t2|v1|h": 4
+      },
+      "notes": {
+        "n1|g1": "[Hypothetical example] Clinical functional needs → candidate neural networks. Deliverables: task definition, target network and evidence level. Acceptance: clinical and neuroscience agreement. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "t1|n3": "[Hypothetical example] Venous anatomy → stent constraints. Deliverables: imaging variable dictionary and design inputs. Acceptance: intervention, imaging and device experts agree; not a clinical procedure guide. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "m1|n2": "[Hypothetical example] Neural sources → electric field forward model. Deliverables: source and conducting medium assumptions, boundary conditions and uncertainty list. Acceptance: neuroscience and modeling joint review. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "m2|n4": "[Hypothetical example] Blood flow and vascular mechanics → computational model. Deliverables: parameter ranges, applicability and validation plan. Acceptance: mechanics and clinical experts agree. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "p1|g2": "[Hypothetical example] Medical safety goals → research requirements. Deliverables: risk list, metrics and decision authority. Acceptance: clinical, ethics and systems leads agree. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "t2|v1": "[Hypothetical example] Neural signal needs → electrode performance. Deliverables: candidate bandwidth, spatial information and SNR requirements. Acceptance: model and bench evidence, not channel count alone. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "t1|m2": "[Candidate interface] Flow/mechanics models → structural design constraints. Deliverables: model-supported design trade-offs and bench test plan. Acceptance: mechanics, device and intervention joint review.",
+        "t2|m1": "[Candidate interface] Forward model → electrode layout and effective observation. Deliverables: candidate layouts, information-gain comparisons and model error. Acceptance: neuroscience and engineering agreement.",
+        "t3|n5": "[Candidate interface] Blood contact and tissue response → packaging requirements. Deliverables: material risks and validation items. Acceptance: vascular biology and device experts agree.",
+        "p2|t4": "[Candidate interface] Delivery system constraints → bench validation. Deliverables: compatibility and reliability test matrix. Acceptance: intervention and engineering agreement.",
+        "m4|v1": "[Candidate interface] Endovascular electrical signals → intention decoding. Deliverables: data dictionary, noise model and validation split. Acceptance: independent data and neuroscience review.",
+        "t3|m3": "[Candidate interface] Interface and aging model → packaging improvements. Deliverables: key failure modes and validation metrics. Acceptance: materials and biointerface joint review."
+      },
+      "needs": {
+        "n1|g1": 17,
+        "t1|n3": 20,
+        "m1|n2": 18,
+        "m2|n4": 16,
+        "p1|g2": 19,
+        "t2|v1": 17,
+        "t1|m2": 18,
+        "t2|m1": 18,
+        "t3|n5": 18,
+        "p2|t4": 16,
+        "m4|v1": 17,
+        "t3|m3": 16
+      },
+      "threshold": 3,
+      "Q": {
+        "m1|n2|k2": 4,
+        "m1|n2|k6": 3,
+        "m1|n2|k8": 4,
+        "m2|n4|k1": 3,
+        "m2|n4|k4": 3,
+        "m2|n4|k5": 4,
+        "m2|n4|k8": 4,
+        "n1|g1|k1": 4,
+        "n1|g1|k2": 4,
+        "n1|g1|k10": 2,
+        "p1|g2|k1": 4,
+        "p1|g2|k3": 4,
+        "p1|g2|k9": 3,
+        "p1|g2|k10": 3,
+        "t1|n3|k1": 4,
+        "t1|n3|k3": 4,
+        "t1|n3|k5": 4,
+        "t1|n3|k6": 3,
+        "t2|v1|k2": 4,
+        "t2|v1|k6": 4,
+        "t2|v1|k7": 3
+      },
+      "B": {
+        "m1|n2|h": 1,
+        "m1|n2|b": 2,
+        "m1|n2|i": 2,
+        "m2|n4|h": 1,
+        "m2|n4|i": 1,
+        "m2|n4|e": 2,
+        "n1|g1|a": 1,
+        "n1|g1|b": 1,
+        "n1|g1|h": 2,
+        "p1|g2|h": 1,
+        "p1|g2|j": 1,
+        "p1|g2|a": 2,
+        "t1|n3|a": 1,
+        "t1|n3|e": 1,
+        "t1|n3|h": 2,
+        "t2|v1|b": 1,
+        "t2|v1|f": 1,
+        "t2|v1|h": 2
+      },
+      "roles": {},
+      "selected": {},
+      "min_hours": 1.0,
+      "T_tau": {
+        "g2|m5": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "g2|v3": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "g2|v5": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "g3|g2": {
+          "任务协调": {
+            "seconds": 28800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "g3|m3": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "g3|v4": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "g4|g1": {
+          "任务协调": {
+            "seconds": 14400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "g4|g2": {
+          "任务协调": {
+            "seconds": 28800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "g4|g3": {
+          "任务协调": {
+            "seconds": 3600.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "g4|m4": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "g4|p5": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "g4|v6": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m1|n2": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m1|t2": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m1|v2": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m2|n3": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m2|n4": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m2|t1": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m2|v3": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m3|n5": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m3|n6": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m3|p3": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m3|p5": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m3|v4": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m4|m1": {
+          "任务协调": {
+            "seconds": 3600.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          },
+          "计算处理": {
+            "seconds": 0.5,
+            "kind": "计算处理",
+            "basis": "假设演示",
+            "note": "Synthetic teaching values; not human experiments or measured performance. Define time metrics and evidence for real projects."
+          }
+        },
+        "m4|m3": {
+          "任务协调": {
+            "seconds": 7200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m4|p5": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m4|t5": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          },
+          "计算处理": {
+            "seconds": 0.12,
+            "kind": "计算处理",
+            "basis": "假设演示",
+            "note": "Synthetic teaching values; not human experiments or measured performance. Define time metrics and evidence for real projects."
+          }
+        },
+        "m4|v1": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          },
+          "计算处理": {
+            "seconds": 0.1,
+            "kind": "计算处理",
+            "basis": "假设演示",
+            "note": "Synthetic teaching values; not human experiments or measured performance. Define time metrics and evidence for real projects."
+          }
+        },
+        "m4|v6": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m5|g2": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m5|m2": {
+          "任务协调": {
+            "seconds": 28800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m5|m3": {
+          "任务协调": {
+            "seconds": 3600.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m5|v3": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m5|v4": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "m5|v5": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "n1|g1": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "n2|n1": {
+          "任务协调": {
+            "seconds": 7200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          },
+          "生理响应": {
+            "seconds": 0.05,
+            "kind": "生理响应",
+            "basis": "假设演示",
+            "note": "Synthetic teaching values; not human experiments or measured performance. Define time metrics and evidence for real projects."
+          }
+        },
+        "n3|g2": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "n4|n3": {
+          "任务协调": {
+            "seconds": 28800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "n4|n5": {
+          "任务协调": {
+            "seconds": 3600.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          },
+          "生理响应": {
+            "seconds": 1800.0,
+            "kind": "生理响应",
+            "basis": "假设演示",
+            "note": "Synthetic teaching values; not human experiments or measured performance. Define time metrics and evidence for real projects."
+          }
+        },
+        "n4|t1": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "n5|n4": {
+          "任务协调": {
+            "seconds": 14400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          },
+          "生理响应": {
+            "seconds": 7200.0,
+            "kind": "生理响应",
+            "basis": "假设演示",
+            "note": "Synthetic teaching values; not human experiments or measured performance. Define time metrics and evidence for real projects."
+          }
+        },
+        "n5|t1": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "n5|t3": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "n6|n5": {
+          "任务协调": {
+            "seconds": 7200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          },
+          "生理响应": {
+            "seconds": 259200.0,
+            "kind": "生理响应",
+            "basis": "假设演示",
+            "note": "Synthetic teaching values; not human experiments or measured performance. Define time metrics and evidence for real projects."
+          }
+        },
+        "n6|t2": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "n6|t3": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "o1|o2": {
+          "任务协调": {
+            "seconds": 3600.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "o1|p4": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "o3|o1": {
+          "任务协调": {
+            "seconds": 14400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "o3|p2": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "o4|m1": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "o4|m4": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "o4|o2": {
+          "任务协调": {
+            "seconds": 14400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "o4|o3": {
+          "任务协调": {
+            "seconds": 28800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "o5|o1": {
+          "任务协调": {
+            "seconds": 3600.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "o5|p4": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "o5|p5": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p1|g1": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p1|g2": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p1|n3": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p1|o1": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p1|o2": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p1|p5": {
+          "任务协调": {
+            "seconds": 3600.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p1|v2": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p2|m1": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p2|m2": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p2|o3": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p2|p1": {
+          "任务协调": {
+            "seconds": 7200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p2|p3": {
+          "任务协调": {
+            "seconds": 14400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p2|t1": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p2|t2": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p2|t3": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p2|t4": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p2|t5": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p3|g2": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p3|m5": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p3|n5": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p3|o3": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p3|p2": {
+          "任务协调": {
+            "seconds": 3600.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p3|t1": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p3|t3": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p3|v5": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p4|g2": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p4|m4": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p4|m5": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p4|o1": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p4|o5": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p4|p3": {
+          "任务协调": {
+            "seconds": 7200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p4|t4": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p5|g4": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p5|m4": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p5|o1": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p5|o5": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p5|p4": {
+          "任务协调": {
+            "seconds": 28800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p5|v3": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p5|v4": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "p5|v6": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t1|g2": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t1|m2": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t1|n3": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t1|n4": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t1|p2": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t1|p3": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t1|t2": {
+          "任务协调": {
+            "seconds": 7200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t1|t4": {
+          "任务协调": {
+            "seconds": 14400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t1|v2": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t2|m1": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t2|n2": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t2|n6": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t2|t1": {
+          "任务协调": {
+            "seconds": 28800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t2|v1": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t3|m3": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t3|n5": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t3|n6": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t3|p3": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t3|t2": {
+          "任务协调": {
+            "seconds": 7200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t4|n3": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t4|t1": {
+          "任务协调": {
+            "seconds": 28800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t4|v2": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t5|g3": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t5|t3": {
+          "任务协调": {
+            "seconds": 14400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "t5|v1": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          },
+          "物理传输": {
+            "seconds": 0.002,
+            "kind": "物理传输",
+            "basis": "假设演示",
+            "note": "Synthetic teaching values; not human experiments or measured performance. Define time metrics and evidence for real projects."
+          }
+        },
+        "v1|n2": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          },
+          "物理传输": {
+            "seconds": 0.001,
+            "kind": "物理传输",
+            "basis": "假设演示",
+            "note": "Synthetic teaching values; not human experiments or measured performance. Define time metrics and evidence for real projects."
+          }
+        },
+        "v1|t2": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "v1|t5": {
+          "任务协调": {
+            "seconds": 172800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          },
+          "物理传输": {
+            "seconds": 0.01,
+            "kind": "物理传输",
+            "basis": "假设演示",
+            "note": "Synthetic teaching values; not human experiments or measured performance. Define time metrics and evidence for real projects."
+          }
+        },
+        "v1|v4": {
+          "任务协调": {
+            "seconds": 28800.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "v2|n3": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "v3|n4": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "v3|v2": {
+          "任务协调": {
+            "seconds": 14400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "v4|n6": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "v4|t2": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "v4|t3": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "v4|v5": {
+          "任务协调": {
+            "seconds": 14400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "v5|n5": {
+          "任务协调": {
+            "seconds": 259200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "v6|g1": {
+          "任务协调": {
+            "seconds": 43200.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        },
+        "v6|g4": {
+          "任务协调": {
+            "seconds": 86400.0,
+            "kind": "任务协调",
+            "basis": "假设演示",
+            "note": "Synthetic teaching example: 1–8 h within original domains, 12–72 h across domains. Not measured or a physiological response."
+          }
+        }
+      },
+      "T_node": {
+        "g1": {
+          "组织状态变化": {
+            "seconds": 180.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "g2": {
+          "组织状态变化": {
+            "seconds": 1800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "g3": {
+          "组织状态变化": {
+            "seconds": 7200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "g4": {
+          "组织状态变化": {
+            "seconds": 43200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "n1": {
+          "组织状态变化": {
+            "seconds": 172800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "n2": {
+          "组织状态变化": {
+            "seconds": 180.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          },
+          "生理状态变化": {
+            "seconds": 0.05,
+            "kind": "生理状态变化",
+            "basis": "假设演示",
+            "note": "Purely hypothetical teaching example"
+          }
+        },
+        "n3": {
+          "组织状态变化": {
+            "seconds": 1800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "n4": {
+          "组织状态变化": {
+            "seconds": 7200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "n5": {
+          "组织状态变化": {
+            "seconds": 43200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "n6": {
+          "组织状态变化": {
+            "seconds": 172800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "v1": {
+          "组织状态变化": {
+            "seconds": 180.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "v2": {
+          "组织状态变化": {
+            "seconds": 1800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "v3": {
+          "组织状态变化": {
+            "seconds": 7200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "v4": {
+          "组织状态变化": {
+            "seconds": 43200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "v5": {
+          "组织状态变化": {
+            "seconds": 172800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "v6": {
+          "组织状态变化": {
+            "seconds": 180.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "t1": {
+          "组织状态变化": {
+            "seconds": 1800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "t2": {
+          "组织状态变化": {
+            "seconds": 7200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "t3": {
+          "组织状态变化": {
+            "seconds": 43200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "t4": {
+          "组织状态变化": {
+            "seconds": 172800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "t5": {
+          "组织状态变化": {
+            "seconds": 180.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "m1": {
+          "组织状态变化": {
+            "seconds": 1800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "m2": {
+          "组织状态变化": {
+            "seconds": 7200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "m3": {
+          "组织状态变化": {
+            "seconds": 43200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "m4": {
+          "组织状态变化": {
+            "seconds": 172800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "m5": {
+          "组织状态变化": {
+            "seconds": 180.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "p1": {
+          "组织状态变化": {
+            "seconds": 1800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "p2": {
+          "组织状态变化": {
+            "seconds": 7200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "p3": {
+          "组织状态变化": {
+            "seconds": 43200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "p4": {
+          "组织状态变化": {
+            "seconds": 172800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "p5": {
+          "组织状态变化": {
+            "seconds": 180.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "o1": {
+          "组织状态变化": {
+            "seconds": 1800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "o2": {
+          "组织状态变化": {
+            "seconds": 7200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "o3": {
+          "组织状态变化": {
+            "seconds": 43200.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "o4": {
+          "组织状态变化": {
+            "seconds": 172800.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        },
+        "o5": {
+          "组织状态变化": {
+            "seconds": 180.0,
+            "kind": "组织状态变化",
+            "basis": "假设演示",
+            "note": "Illustrative task-state update time, not neural or vascular physiological time."
+          }
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "name": "02 Device Development and Bench Validation",
+      "M": {
+        "g4|g1": 3,
+        "g4|g2": 3,
+        "g4|g3": 2,
+        "g3|g2": 2,
+        "n2|n1": 3,
+        "n4|n3": 3,
+        "n5|n4": 3,
+        "n6|n5": 3,
+        "n4|n5": 2,
+        "v1|v4": 2,
+        "v3|v2": 2,
+        "v4|v5": 2,
+        "t2|t1": 3,
+        "t1|t2": 2,
+        "t3|t2": 3,
+        "t4|t1": 3,
+        "t1|t4": 3,
+        "t5|t3": 3,
+        "m4|m1": 3,
+        "m4|m3": 2,
+        "m5|m2": 3,
+        "m5|m3": 3,
+        "p2|p1": 3,
+        "p3|p2": 3,
+        "p4|p3": 3,
+        "p5|p4": 3,
+        "p2|p3": 2,
+        "p1|p5": 2,
+        "o1|o2": 2,
+        "o3|o1": 3,
+        "o4|o2": 3,
+        "o4|o3": 3,
+        "o5|o1": 3,
+        "n1|g1": 3,
+        "n3|g2": 2,
+        "v1|n2": 3,
+        "v2|n3": 3,
+        "v3|n4": 3,
+        "v4|n6": 3,
+        "v5|n5": 3,
+        "v6|g1": 3,
+        "v6|g4": 3,
+        "t1|n3": 3,
+        "t1|n4": 3,
+        "t1|g2": 3,
+        "t1|v2": 3,
+        "t2|v1": 3,
+        "t2|n2": 3,
+        "t2|n6": 2,
+        "t3|n5": 3,
+        "t3|n6": 3,
+        "t4|n3": 3,
+        "t4|v2": 3,
+        "t5|v1": 3,
+        "t5|g3": 3,
+        "n4|t1": 3,
+        "n5|t1": 3,
+        "n5|t3": 3,
+        "n6|t2": 3,
+        "n6|t3": 3,
+        "v1|t2": 3,
+        "v1|t5": 3,
+        "v4|t2": 3,
+        "v4|t3": 3,
+        "m1|n2": 3,
+        "m1|v2": 3,
+        "m1|t2": 3,
+        "m2|n3": 3,
+        "m2|n4": 3,
+        "m2|t1": 3,
+        "m2|v3": 2,
+        "m3|n5": 3,
+        "m3|n6": 3,
+        "m3|v4": 3,
+        "m4|v1": 3,
+        "m4|v6": 3,
+        "m4|t5": 2,
+        "m5|g2": 3,
+        "m5|v3": 3,
+        "m5|v5": 3,
+        "m5|v4": 2,
+        "t1|m2": 3,
+        "t2|m1": 3,
+        "t3|m3": 3,
+        "g2|m5": 3,
+        "g2|v3": 3,
+        "g2|v5": 3,
+        "g3|v4": 3,
+        "g3|m3": 3,
+        "g4|v6": 3,
+        "g4|m4": 3,
+        "p1|g1": 3,
+        "p1|g2": 3,
+        "p1|n3": 3,
+        "p1|v2": 3,
+        "p1|o1": 3,
+        "p1|o2": 2,
+        "p2|t1": 3,
+        "p2|t2": 3,
+        "p2|t3": 3,
+        "p2|t4": 3,
+        "p2|t5": 3,
+        "p2|m1": 3,
+        "p2|m2": 3,
+        "p2|o3": 3,
+        "p3|n5": 3,
+        "p3|m5": 3,
+        "p3|g2": 3,
+        "p3|o3": 3,
+        "p3|t1": 3,
+        "p3|t3": 3,
+        "p3|v5": 3,
+        "p4|g2": 3,
+        "p4|m5": 3,
+        "p4|o1": 3,
+        "p4|o5": 3,
+        "p4|t4": 3,
+        "p4|m4": 2,
+        "p5|v3": 3,
+        "p5|v4": 3,
+        "p5|v6": 3,
+        "p5|g4": 3,
+        "p5|o1": 3,
+        "p5|o5": 3,
+        "p5|m4": 2,
+        "t1|p2": 2,
+        "t1|p3": 2,
+        "t3|p3": 2,
+        "m3|p3": 2,
+        "m3|p5": 2,
+        "m4|p5": 2,
+        "g4|p5": 3,
+        "o1|p4": 3,
+        "o3|p2": 2,
+        "o4|m1": 2,
+        "o4|m4": 2,
+        "o5|p4": 3,
+        "o5|p5": 3
+      },
+      "K": {
+        "n1|g1": 2,
+        "t1|n3": 2,
+        "m1|n2": 2,
+        "m2|n4": 2,
+        "p1|g2": 2,
+        "t2|v1": 2,
+        "p3|n5": 2,
+        "m3|v4": 2,
+        "m5|v3": 2,
+        "p3|t3": 2,
+        "p4|m5": 2,
+        "t1|p3": 2,
+        "t1|m2": 3,
+        "t2|m1": 3,
+        "t3|n5": 3,
+        "p2|t4": 3,
+        "m4|v1": 3,
+        "t3|m3": 3
+      },
+      "C": {
+        "t1|m2|a": 2,
+        "t1|m2|e": 3,
+        "t1|m2|f": 3,
+        "t1|m2|i": 2,
+        "t2|m1|b": 3,
+        "t2|m1|f": 3,
+        "t2|m1|g": 3,
+        "t2|m1|i": 3,
+        "t3|n5|d": 3,
+        "t3|n5|e": 3,
+        "t3|n5|f": 3,
+        "t3|n5|h": 2,
+        "p2|t4|a": 3,
+        "p2|t4|e": 2,
+        "p2|t4|f": 3,
+        "p2|t4|h": 3,
+        "m4|v1|b": 3,
+        "m4|v1|g": 3,
+        "m4|v1|i": 2,
+        "m4|v1|h": 2,
+        "t3|m3|d": 3,
+        "t3|m3|e": 3,
+        "t3|m3|f": 3,
+        "t3|m3|i": 2,
+        "n1|g1|a": 3,
+        "n1|g1|b": 3,
+        "n1|g1|h": 3,
+        "n1|g1|i": 2,
+        "t1|n3|a": 3,
+        "t1|n3|c": 3,
+        "t1|n3|e": 3,
+        "t1|n3|f": 2,
+        "t1|n3|h": 2,
+        "m1|n2|b": 3,
+        "m1|n2|c": 2,
+        "m1|n2|g": 2,
+        "m1|n2|i": 3,
+        "m2|n4|a": 2,
+        "m2|n4|e": 3,
+        "m2|n4|i": 3,
+        "m2|n4|h": 2,
+        "p1|g2|a": 3,
+        "p1|g2|d": 3,
+        "p1|g2|j": 3,
+        "p1|g2|h": 2,
+        "p1|g2|i": 2,
+        "t2|v1|b": 2,
+        "t2|v1|f": 3,
+        "t2|v1|g": 2,
+        "t2|v1|h": 3,
+        "p3|n5|a": 2,
+        "p3|n5|d": 3,
+        "p3|n5|j": 3,
+        "p3|n5|h": 2,
+        "m3|v4|d": 3,
+        "m3|v4|f": 3,
+        "m3|v4|g": 3,
+        "m3|v4|i": 3,
+        "m5|v3|a": 3,
+        "m5|v3|c": 3,
+        "m5|v3|i": 3,
+        "m5|v3|j": 2,
+        "p3|t3|d": 3,
+        "p3|t3|e": 3,
+        "p3|t3|f": 3,
+        "p3|t3|h": 2,
+        "p4|m5|a": 3,
+        "p4|m5|j": 3,
+        "p4|m5|h": 3,
+        "p4|m5|i": 2,
+        "t1|p3|a": 2,
+        "t1|p3|e": 3,
+        "t1|p3|f": 3,
+        "t1|p3|h": 2
+      },
+      "R": {
+        "t1|m2|a": 3,
+        "t1|m2|e": 7,
+        "t1|m2|f": 5,
+        "t1|m2|i": 3,
+        "t2|m1|b": 4,
+        "t2|m1|f": 6,
+        "t2|m1|g": 4,
+        "t2|m1|i": 4,
+        "t3|n5|d": 7,
+        "t3|n5|e": 4,
+        "t3|n5|f": 4,
+        "t3|n5|h": 3,
+        "p2|t4|a": 5,
+        "p2|t4|e": 3,
+        "p2|t4|f": 4,
+        "p2|t4|h": 4,
+        "m4|v1|b": 5,
+        "m4|v1|g": 7,
+        "m4|v1|i": 3,
+        "m4|v1|h": 2,
+        "t3|m3|d": 4,
+        "t3|m3|e": 5,
+        "t3|m3|f": 4,
+        "t3|m3|i": 3
+      },
+      "notes": {
+        "t1|m2": "[Hypothetical example] Flow/mechanics models → structural design constraints. Deliverables: model-supported design trade-offs and bench test plan. Acceptance: mechanics, device and intervention joint review. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "t2|m1": "[Hypothetical example] Forward model → electrode layout and effective observation. Deliverables: candidate layouts, information-gain comparisons and model error. Acceptance: neuroscience and engineering agreement. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "t3|n5": "[Hypothetical example] Blood contact and tissue response → packaging requirements. Deliverables: material risks and validation items. Acceptance: vascular biology and device experts agree. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "p2|t4": "[Hypothetical example] Delivery system constraints → bench validation. Deliverables: compatibility and reliability test matrix. Acceptance: intervention and engineering agreement. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "m4|v1": "[Hypothetical example] Endovascular electrical signals → intention decoding. Deliverables: data dictionary, noise model and validation split. Acceptance: independent data and neuroscience review. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "t3|m3": "[Hypothetical example] Interface and aging model → packaging improvements. Deliverables: key failure modes and validation metrics. Acceptance: materials and biointerface joint review. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "n1|g1": "[Candidate interface] Clinical functional needs → candidate neural networks. Deliverables: task definition, target network and evidence level. Acceptance: clinical and neuroscience agreement.",
+        "t1|n3": "[Candidate interface] Venous anatomy → stent constraints. Deliverables: imaging variable dictionary and design inputs. Acceptance: intervention, imaging and device experts agree; not a clinical procedure guide.",
+        "m1|n2": "[Candidate interface] Neural sources → electric field forward model. Deliverables: source and conducting medium assumptions, boundary conditions and uncertainty list. Acceptance: neuroscience and modeling joint review.",
+        "m2|n4": "[Candidate interface] Blood flow and vascular mechanics → computational model. Deliverables: parameter ranges, applicability and validation plan. Acceptance: mechanics and clinical experts agree.",
+        "p1|g2": "[Candidate interface] Medical safety goals → research requirements. Deliverables: risk list, metrics and decision authority. Acceptance: clinical, ethics and systems leads agree.",
+        "t2|v1": "[Candidate interface] Neural signal needs → electrode performance. Deliverables: candidate bandwidth, spatial information and SNR requirements. Acceptance: model and bench evidence, not channel count alone.",
+        "p3|n5": "[Candidate interface] Thrombus and endothelial response → preclinical evaluation. Deliverables: biosafety evidence matrix and research boundaries. Acceptance: biology, clinical and ethics review.",
+        "m3|v4": "[Candidate interface] Impedance and signal drift → interface model. Deliverables: candidate mechanisms and independent validation plan. Acceptance: impedance alone is not equivalent to tissue response.",
+        "m5|v3": "[Candidate interface] Blood flow and patency evidence → risk model. Deliverables: risk levels, uncertainty and imaging evidence. Acceptance: clinical and imaging joint verification.",
+        "p3|t3": "[Candidate interface] Encapsulation materials → biosafety and reliability evaluation. Deliverables: material inventory, validation evidence and traceability. Acceptance: biology, materials and device experts agree.",
+        "p4|m5": "[Candidate interface] Risk model → clinical study eligibility evidence. Deliverables: evidence gaps and risk control list. Acceptance: independent review through applicable procedures; resource scores cannot replace clinical or ethics approval.",
+        "t1|p3": "[Candidate interface] Preclinical findings → stent design feedback. Deliverables: rationale for change and revalidation plan. Acceptance: intervention, engineering and risk leads sign off."
+      },
+      "needs": {
+        "t1|m2": 18,
+        "t2|m1": 18,
+        "t3|n5": 18,
+        "p2|t4": 16,
+        "m4|v1": 17,
+        "t3|m3": 16,
+        "n1|g1": 17,
+        "t1|n3": 20,
+        "m1|n2": 18,
+        "m2|n4": 16,
+        "p1|g2": 19,
+        "t2|v1": 17,
+        "p3|n5": 17,
+        "m3|v4": 17,
+        "m5|v3": 17,
+        "p3|t3": 18,
+        "p4|m5": 17,
+        "t1|p3": 17
+      },
+      "threshold": 3,
+      "Q": {
+        "m4|v1|k2": 3,
+        "m4|v1|k6": 3,
+        "m4|v1|k7": 4,
+        "m4|v1|k8": 3,
+        "p2|t4|k1": 4,
+        "p2|t4|k5": 4,
+        "p2|t4|k6": 3,
+        "p2|t4|k9": 3,
+        "t1|m2|k4": 3,
+        "t1|m2|k5": 4,
+        "t1|m2|k6": 4,
+        "t1|m2|k8": 4,
+        "t2|m1|k2": 4,
+        "t2|m1|k6": 4,
+        "t2|m1|k8": 4,
+        "t3|m3|k4": 4,
+        "t3|m3|k5": 4,
+        "t3|m3|k6": 4,
+        "t3|m3|k8": 3,
+        "t3|n5|k4": 4,
+        "t3|n5|k5": 3,
+        "t3|n5|k6": 4
+      },
+      "B": {
+        "m4|v1|b": 1,
+        "m4|v1|f": 1,
+        "m4|v1|g": 2,
+        "p2|t4|a": 1,
+        "p2|t4|f": 1,
+        "p2|t4|h": 2,
+        "t1|m2|f": 1,
+        "t1|m2|i": 1,
+        "t1|m2|e": 2,
+        "t2|m1|b": 1,
+        "t2|m1|g": 1,
+        "t2|m1|h": 2,
+        "t3|m3|d": 1,
+        "t3|m3|f": 1,
+        "t3|m3|h": 2,
+        "t3|n5|d": 1,
+        "t3|n5|f": 1,
+        "t3|n5|h": 2
+      },
+      "roles": {},
+      "selected": {},
+      "min_hours": 1.0,
+      "T_tau": {},
+      "T_node": {}
+    },
+    {
+      "id": "s3",
+      "name": "03 Preclinical Validation and Risk Assessment",
+      "M": {
+        "g4|g1": 3,
+        "g4|g2": 3,
+        "g4|g3": 2,
+        "g3|g2": 2,
+        "n2|n1": 3,
+        "n4|n3": 3,
+        "n5|n4": 3,
+        "n6|n5": 3,
+        "n4|n5": 2,
+        "v1|v4": 2,
+        "v3|v2": 2,
+        "v4|v5": 2,
+        "t2|t1": 3,
+        "t1|t2": 2,
+        "t3|t2": 3,
+        "t4|t1": 3,
+        "t1|t4": 3,
+        "t5|t3": 3,
+        "m4|m1": 3,
+        "m4|m3": 2,
+        "m5|m2": 3,
+        "m5|m3": 3,
+        "p2|p1": 3,
+        "p3|p2": 3,
+        "p4|p3": 3,
+        "p5|p4": 3,
+        "p2|p3": 2,
+        "p1|p5": 2,
+        "o1|o2": 2,
+        "o3|o1": 3,
+        "o4|o2": 3,
+        "o4|o3": 3,
+        "o5|o1": 3,
+        "n1|g1": 3,
+        "n3|g2": 2,
+        "v1|n2": 3,
+        "v2|n3": 3,
+        "v3|n4": 3,
+        "v4|n6": 3,
+        "v5|n5": 3,
+        "v6|g1": 3,
+        "v6|g4": 3,
+        "t1|n3": 3,
+        "t1|n4": 3,
+        "t1|g2": 3,
+        "t1|v2": 3,
+        "t2|v1": 3,
+        "t2|n2": 3,
+        "t2|n6": 2,
+        "t3|n5": 3,
+        "t3|n6": 3,
+        "t4|n3": 3,
+        "t4|v2": 3,
+        "t5|v1": 3,
+        "t5|g3": 3,
+        "n4|t1": 3,
+        "n5|t1": 3,
+        "n5|t3": 3,
+        "n6|t2": 3,
+        "n6|t3": 3,
+        "v1|t2": 3,
+        "v1|t5": 3,
+        "v4|t2": 3,
+        "v4|t3": 3,
+        "m1|n2": 3,
+        "m1|v2": 3,
+        "m1|t2": 3,
+        "m2|n3": 3,
+        "m2|n4": 3,
+        "m2|t1": 3,
+        "m2|v3": 2,
+        "m3|n5": 3,
+        "m3|n6": 3,
+        "m3|v4": 3,
+        "m4|v1": 3,
+        "m4|v6": 3,
+        "m4|t5": 2,
+        "m5|g2": 3,
+        "m5|v3": 3,
+        "m5|v5": 3,
+        "m5|v4": 2,
+        "t1|m2": 3,
+        "t2|m1": 3,
+        "t3|m3": 3,
+        "g2|m5": 3,
+        "g2|v3": 3,
+        "g2|v5": 3,
+        "g3|v4": 3,
+        "g3|m3": 3,
+        "g4|v6": 3,
+        "g4|m4": 3,
+        "p1|g1": 3,
+        "p1|g2": 3,
+        "p1|n3": 3,
+        "p1|v2": 3,
+        "p1|o1": 3,
+        "p1|o2": 2,
+        "p2|t1": 3,
+        "p2|t2": 3,
+        "p2|t3": 3,
+        "p2|t4": 3,
+        "p2|t5": 3,
+        "p2|m1": 3,
+        "p2|m2": 3,
+        "p2|o3": 3,
+        "p3|n5": 3,
+        "p3|m5": 3,
+        "p3|g2": 3,
+        "p3|o3": 3,
+        "p3|t1": 3,
+        "p3|t3": 3,
+        "p3|v5": 3,
+        "p4|g2": 3,
+        "p4|m5": 3,
+        "p4|o1": 3,
+        "p4|o5": 3,
+        "p4|t4": 3,
+        "p4|m4": 2,
+        "p5|v3": 3,
+        "p5|v4": 3,
+        "p5|v6": 3,
+        "p5|g4": 3,
+        "p5|o1": 3,
+        "p5|o5": 3,
+        "p5|m4": 2,
+        "t1|p2": 2,
+        "t1|p3": 2,
+        "t3|p3": 2,
+        "m3|p3": 2,
+        "m3|p5": 2,
+        "m4|p5": 2,
+        "g4|p5": 3,
+        "o1|p4": 3,
+        "o3|p2": 2,
+        "o4|m1": 2,
+        "o4|m4": 2,
+        "o5|p4": 3,
+        "o5|p5": 3
+      },
+      "K": {
+        "t1|m2": 2,
+        "t2|m1": 2,
+        "t3|n5": 2,
+        "p2|t4": 2,
+        "m4|v1": 2,
+        "t3|m3": 2,
+        "p4|g2": 2,
+        "p5|v3": 2,
+        "g3|v4": 2,
+        "g4|m4": 2,
+        "m3|p5": 2,
+        "g4|p5": 2,
+        "p3|n5": 3,
+        "m3|v4": 3,
+        "m5|v3": 3,
+        "p3|t3": 3,
+        "p4|m5": 3,
+        "t1|p3": 3
+      },
+      "C": {
+        "p3|n5|a": 2,
+        "p3|n5|d": 3,
+        "p3|n5|j": 3,
+        "p3|n5|h": 2,
+        "m3|v4|d": 3,
+        "m3|v4|f": 3,
+        "m3|v4|g": 3,
+        "m3|v4|i": 3,
+        "m5|v3|a": 3,
+        "m5|v3|c": 3,
+        "m5|v3|i": 3,
+        "m5|v3|j": 2,
+        "p3|t3|d": 3,
+        "p3|t3|e": 3,
+        "p3|t3|f": 3,
+        "p3|t3|h": 2,
+        "p4|m5|a": 3,
+        "p4|m5|j": 3,
+        "p4|m5|h": 3,
+        "p4|m5|i": 2,
+        "t1|p3|a": 2,
+        "t1|p3|e": 3,
+        "t1|p3|f": 3,
+        "t1|p3|h": 2,
+        "t1|m2|a": 2,
+        "t1|m2|e": 3,
+        "t1|m2|f": 3,
+        "t1|m2|i": 2,
+        "t2|m1|b": 3,
+        "t2|m1|f": 3,
+        "t2|m1|g": 3,
+        "t2|m1|i": 3,
+        "t3|n5|d": 3,
+        "t3|n5|e": 3,
+        "t3|n5|f": 3,
+        "t3|n5|h": 2,
+        "p2|t4|a": 3,
+        "p2|t4|e": 2,
+        "p2|t4|f": 3,
+        "p2|t4|h": 3,
+        "m4|v1|b": 3,
+        "m4|v1|g": 3,
+        "m4|v1|i": 2,
+        "m4|v1|h": 2,
+        "t3|m3|d": 3,
+        "t3|m3|e": 3,
+        "t3|m3|f": 3,
+        "t3|m3|i": 2,
+        "p4|g2|a": 3,
+        "p4|g2|j": 3,
+        "p4|g2|h": 3,
+        "p4|g2|i": 2,
+        "p5|v3|a": 3,
+        "p5|v3|c": 3,
+        "p5|v3|j": 2,
+        "p5|v3|h": 2,
+        "g3|v4|d": 2,
+        "g3|v4|f": 3,
+        "g3|v4|g": 3,
+        "g3|v4|i": 3,
+        "g4|m4|a": 3,
+        "g4|m4|b": 3,
+        "g4|m4|g": 3,
+        "g4|m4|j": 3,
+        "g4|m4|h": 2,
+        "m3|p5|d": 3,
+        "m3|p5|f": 3,
+        "m3|p5|i": 3,
+        "m3|p5|h": 2,
+        "g4|p5|a": 3,
+        "g4|p5|b": 2,
+        "g4|p5|j": 2,
+        "g4|p5|h": 3
+      },
+      "R": {
+        "p3|n5|a": 3,
+        "p3|n5|d": 7,
+        "p3|n5|j": 4,
+        "p3|n5|h": 3,
+        "m3|v4|d": 5,
+        "m3|v4|f": 4,
+        "m3|v4|g": 4,
+        "m3|v4|i": 4,
+        "m5|v3|a": 5,
+        "m5|v3|c": 5,
+        "m5|v3|i": 4,
+        "m5|v3|j": 3,
+        "p3|t3|d": 4,
+        "p3|t3|e": 6,
+        "p3|t3|f": 5,
+        "p3|t3|h": 3,
+        "p4|m5|a": 4,
+        "p4|m5|j": 6,
+        "p4|m5|h": 4,
+        "p4|m5|i": 3,
+        "t1|p3|a": 3,
+        "t1|p3|e": 6,
+        "t1|p3|f": 5,
+        "t1|p3|h": 3
+      },
+      "notes": {
+        "p3|n5": "[Hypothetical example] Thrombus and endothelial response → preclinical evaluation. Deliverables: biosafety evidence matrix and research boundaries. Acceptance: biology, clinical and ethics review. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "m3|v4": "[Hypothetical example] Impedance and signal drift → interface model. Deliverables: candidate mechanisms and independent validation plan. Acceptance: impedance alone is not equivalent to tissue response. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "m5|v3": "[Hypothetical example] Blood flow and patency evidence → risk model. Deliverables: risk levels, uncertainty and imaging evidence. Acceptance: clinical and imaging joint verification. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "p3|t3": "[Hypothetical example] Encapsulation materials → biosafety and reliability evaluation. Deliverables: material inventory, validation evidence and traceability. Acceptance: biology, materials and device experts agree. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "p4|m5": "[Hypothetical example] Risk model → clinical study eligibility evidence. Deliverables: evidence gaps and risk control list. Acceptance: independent review through applicable procedures; resource scores cannot replace clinical or ethics approval. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "t1|p3": "[Hypothetical example] Preclinical findings → stent design feedback. Deliverables: rationale for change and revalidation plan. Acceptance: intervention, engineering and risk leads sign off. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "t1|m2": "[Candidate interface] Flow/mechanics models → structural design constraints. Deliverables: model-supported design trade-offs and bench test plan. Acceptance: mechanics, device and intervention joint review.",
+        "t2|m1": "[Candidate interface] Forward model → electrode layout and effective observation. Deliverables: candidate layouts, information-gain comparisons and model error. Acceptance: neuroscience and engineering agreement.",
+        "t3|n5": "[Candidate interface] Blood contact and tissue response → packaging requirements. Deliverables: material risks and validation items. Acceptance: vascular biology and device experts agree.",
+        "p2|t4": "[Candidate interface] Delivery system constraints → bench validation. Deliverables: compatibility and reliability test matrix. Acceptance: intervention and engineering agreement.",
+        "m4|v1": "[Candidate interface] Endovascular electrical signals → intention decoding. Deliverables: data dictionary, noise model and validation split. Acceptance: independent data and neuroscience review.",
+        "t3|m3": "[Candidate interface] Interface and aging model → packaging improvements. Deliverables: key failure modes and validation metrics. Acceptance: materials and biointerface joint review.",
+        "p4|g2": "[Candidate interface] Medical safety objectives → clinical research plan. Deliverables: safety endpoints and independent review materials. Acceptance: clinical, ethics and statistics review; actual approval requirements apply.",
+        "p5|v3": "[Candidate interface] Vascular imaging and patency indicators → follow-up evidence. Deliverables: consistent variables and escalation pathway. Acceptance: intervention and imaging experts agree.",
+        "g3|v4": "[Candidate interface] Long-term impedance and signal drift → reliability assessment. Deliverables: longitudinal trends, missingness and failure explanations. Acceptance: no single metric substitutes for reliability.",
+        "g4|m4": "[Candidate interface] Algorithm performance → functional and quality-of-life evidence. Deliverables: mapping of decoding performance to clinical endpoints. Acceptance: clinical, neuroscience and statistical joint evaluation.",
+        "m3|p5": "[Candidate interface] Long-term follow-up → biointerface model revision. Deliverables: updated model and traceable evidence. Acceptance: vascular biology, engineering and systems joint review.",
+        "g4|p5": "[Candidate interface] Real-world use and patient feedback → medical value assessment. Deliverables: combined patient-reported and functional outcomes. Acceptance: clinical and statistics review."
+      },
+      "needs": {
+        "p3|n5": 17,
+        "m3|v4": 17,
+        "m5|v3": 17,
+        "p3|t3": 18,
+        "p4|m5": 17,
+        "t1|p3": 17,
+        "t1|m2": 18,
+        "t2|m1": 18,
+        "t3|n5": 18,
+        "p2|t4": 16,
+        "m4|v1": 17,
+        "t3|m3": 16,
+        "p4|g2": 17,
+        "p5|v3": 16,
+        "g3|v4": 17,
+        "g4|m4": 20,
+        "m3|p5": 18,
+        "g4|p5": 14
+      },
+      "threshold": 3,
+      "Q": {
+        "m3|v4|k4": 4,
+        "m3|v4|k6": 4,
+        "m3|v4|k7": 3,
+        "m3|v4|k8": 4,
+        "m5|v3|k1": 4,
+        "m5|v3|k4": 3,
+        "m5|v3|k8": 4,
+        "m5|v3|k10": 4,
+        "p3|n5|k1": 3,
+        "p3|n5|k4": 4,
+        "p3|n5|k10": 4,
+        "p3|t3|k4": 4,
+        "p3|t3|k5": 4,
+        "p3|t3|k6": 4,
+        "p3|t3|k10": 3,
+        "p4|m5|k1": 4,
+        "p4|m5|k8": 3,
+        "p4|m5|k9": 3,
+        "p4|m5|k10": 4,
+        "t1|p3|k1": 4,
+        "t1|p3|k4": 4,
+        "t1|p3|k5": 4,
+        "t1|p3|k6": 3
+      },
+      "B": {
+        "m3|v4|d": 1,
+        "m3|v4|h": 1,
+        "m3|v4|i": 2,
+        "m5|v3|a": 1,
+        "m5|v3|i": 1,
+        "m5|v3|j": 2,
+        "p3|n5|h": 1,
+        "p3|n5|j": 1,
+        "p3|n5|d": 2,
+        "p3|t3|d": 1,
+        "p3|t3|j": 1,
+        "p3|t3|h": 2,
+        "p4|m5|a": 1,
+        "p4|m5|i": 1,
+        "p4|m5|j": 2,
+        "t1|p3|d": 1,
+        "t1|p3|e": 1,
+        "t1|p3|h": 2
+      },
+      "roles": {},
+      "selected": {},
+      "min_hours": 1.0,
+      "T_tau": {},
+      "T_node": {}
+    },
+    {
+      "id": "s4",
+      "name": "04 Clinical Research and Long-term Follow-up",
+      "M": {
+        "g4|g1": 3,
+        "g4|g2": 3,
+        "g4|g3": 2,
+        "g3|g2": 2,
+        "n2|n1": 3,
+        "n4|n3": 3,
+        "n5|n4": 3,
+        "n6|n5": 3,
+        "n4|n5": 2,
+        "v1|v4": 2,
+        "v3|v2": 2,
+        "v4|v5": 2,
+        "t2|t1": 3,
+        "t1|t2": 2,
+        "t3|t2": 3,
+        "t4|t1": 3,
+        "t1|t4": 3,
+        "t5|t3": 3,
+        "m4|m1": 3,
+        "m4|m3": 2,
+        "m5|m2": 3,
+        "m5|m3": 3,
+        "p2|p1": 3,
+        "p3|p2": 3,
+        "p4|p3": 3,
+        "p5|p4": 3,
+        "p2|p3": 2,
+        "p1|p5": 2,
+        "o1|o2": 2,
+        "o3|o1": 3,
+        "o4|o2": 3,
+        "o4|o3": 3,
+        "o5|o1": 3,
+        "n1|g1": 3,
+        "n3|g2": 2,
+        "v1|n2": 3,
+        "v2|n3": 3,
+        "v3|n4": 3,
+        "v4|n6": 3,
+        "v5|n5": 3,
+        "v6|g1": 3,
+        "v6|g4": 3,
+        "t1|n3": 3,
+        "t1|n4": 3,
+        "t1|g2": 3,
+        "t1|v2": 3,
+        "t2|v1": 3,
+        "t2|n2": 3,
+        "t2|n6": 2,
+        "t3|n5": 3,
+        "t3|n6": 3,
+        "t4|n3": 3,
+        "t4|v2": 3,
+        "t5|v1": 3,
+        "t5|g3": 3,
+        "n4|t1": 3,
+        "n5|t1": 3,
+        "n5|t3": 3,
+        "n6|t2": 3,
+        "n6|t3": 3,
+        "v1|t2": 3,
+        "v1|t5": 3,
+        "v4|t2": 3,
+        "v4|t3": 3,
+        "m1|n2": 3,
+        "m1|v2": 3,
+        "m1|t2": 3,
+        "m2|n3": 3,
+        "m2|n4": 3,
+        "m2|t1": 3,
+        "m2|v3": 2,
+        "m3|n5": 3,
+        "m3|n6": 3,
+        "m3|v4": 3,
+        "m4|v1": 3,
+        "m4|v6": 3,
+        "m4|t5": 2,
+        "m5|g2": 3,
+        "m5|v3": 3,
+        "m5|v5": 3,
+        "m5|v4": 2,
+        "t1|m2": 3,
+        "t2|m1": 3,
+        "t3|m3": 3,
+        "g2|m5": 3,
+        "g2|v3": 3,
+        "g2|v5": 3,
+        "g3|v4": 3,
+        "g3|m3": 3,
+        "g4|v6": 3,
+        "g4|m4": 3,
+        "p1|g1": 3,
+        "p1|g2": 3,
+        "p1|n3": 3,
+        "p1|v2": 3,
+        "p1|o1": 3,
+        "p1|o2": 2,
+        "p2|t1": 3,
+        "p2|t2": 3,
+        "p2|t3": 3,
+        "p2|t4": 3,
+        "p2|t5": 3,
+        "p2|m1": 3,
+        "p2|m2": 3,
+        "p2|o3": 3,
+        "p3|n5": 3,
+        "p3|m5": 3,
+        "p3|g2": 3,
+        "p3|o3": 3,
+        "p3|t1": 3,
+        "p3|t3": 3,
+        "p3|v5": 3,
+        "p4|g2": 3,
+        "p4|m5": 3,
+        "p4|o1": 3,
+        "p4|o5": 3,
+        "p4|t4": 3,
+        "p4|m4": 2,
+        "p5|v3": 3,
+        "p5|v4": 3,
+        "p5|v6": 3,
+        "p5|g4": 3,
+        "p5|o1": 3,
+        "p5|o5": 3,
+        "p5|m4": 2,
+        "t1|p2": 2,
+        "t1|p3": 2,
+        "t3|p3": 2,
+        "m3|p3": 2,
+        "m3|p5": 2,
+        "m4|p5": 2,
+        "g4|p5": 3,
+        "o1|p4": 3,
+        "o3|p2": 2,
+        "o4|m1": 2,
+        "o4|m4": 2,
+        "o5|p4": 3,
+        "o5|p5": 3
+      },
+      "K": {
+        "p3|n5": 2,
+        "m3|v4": 2,
+        "m5|v3": 2,
+        "p3|t3": 2,
+        "p4|m5": 2,
+        "t1|p3": 2,
+        "p4|g2": 3,
+        "p5|v3": 3,
+        "g3|v4": 3,
+        "g4|m4": 3,
+        "m3|p5": 3,
+        "g4|p5": 3
+      },
+      "C": {
+        "p4|g2|a": 3,
+        "p4|g2|j": 3,
+        "p4|g2|h": 3,
+        "p4|g2|i": 2,
+        "p5|v3|a": 3,
+        "p5|v3|c": 3,
+        "p5|v3|j": 2,
+        "p5|v3|h": 2,
+        "g3|v4|d": 2,
+        "g3|v4|f": 3,
+        "g3|v4|g": 3,
+        "g3|v4|i": 3,
+        "g4|m4|a": 3,
+        "g4|m4|b": 3,
+        "g4|m4|g": 3,
+        "g4|m4|j": 3,
+        "g4|m4|h": 2,
+        "m3|p5|d": 3,
+        "m3|p5|f": 3,
+        "m3|p5|i": 3,
+        "m3|p5|h": 2,
+        "g4|p5|a": 3,
+        "g4|p5|b": 2,
+        "g4|p5|j": 2,
+        "g4|p5|h": 3,
+        "p3|n5|a": 2,
+        "p3|n5|d": 3,
+        "p3|n5|j": 3,
+        "p3|n5|h": 2,
+        "m3|v4|d": 3,
+        "m3|v4|f": 3,
+        "m3|v4|g": 3,
+        "m3|v4|i": 3,
+        "m5|v3|a": 3,
+        "m5|v3|c": 3,
+        "m5|v3|i": 3,
+        "m5|v3|j": 2,
+        "p3|t3|d": 3,
+        "p3|t3|e": 3,
+        "p3|t3|f": 3,
+        "p3|t3|h": 2,
+        "p4|m5|a": 3,
+        "p4|m5|j": 3,
+        "p4|m5|h": 3,
+        "p4|m5|i": 2,
+        "t1|p3|a": 2,
+        "t1|p3|e": 3,
+        "t1|p3|f": 3,
+        "t1|p3|h": 2
+      },
+      "R": {
+        "p4|g2|a": 5,
+        "p4|g2|j": 6,
+        "p4|g2|h": 4,
+        "p4|g2|i": 2,
+        "p5|v3|a": 4,
+        "p5|v3|c": 7,
+        "p5|v3|j": 3,
+        "p5|v3|h": 2,
+        "g3|v4|d": 3,
+        "g3|v4|f": 5,
+        "g3|v4|g": 5,
+        "g3|v4|i": 4,
+        "g4|m4|a": 4,
+        "g4|m4|b": 4,
+        "g4|m4|g": 5,
+        "g4|m4|j": 4,
+        "g4|m4|h": 3,
+        "m3|p5|d": 6,
+        "m3|p5|f": 4,
+        "m3|p5|i": 5,
+        "m3|p5|h": 3,
+        "g4|p5|a": 4,
+        "g4|p5|b": 3,
+        "g4|p5|j": 3,
+        "g4|p5|h": 4
+      },
+      "notes": {
+        "p4|g2": "[Hypothetical example] Medical safety objectives → clinical research plan. Deliverables: safety endpoints and independent review materials. Acceptance: clinical, ethics and statistics review; actual approval requirements apply. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "p5|v3": "[Hypothetical example] Vascular imaging and patency indicators → follow-up evidence. Deliverables: consistent variables and escalation pathway. Acceptance: intervention and imaging experts agree. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "g3|v4": "[Hypothetical example] Long-term impedance and signal drift → reliability assessment. Deliverables: longitudinal trends, missingness and failure explanations. Acceptance: no single metric substitutes for reliability. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "g4|m4": "[Hypothetical example] Algorithm performance → functional and quality-of-life evidence. Deliverables: mapping of decoding performance to clinical endpoints. Acceptance: clinical, neuroscience and statistical joint evaluation. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "m3|p5": "[Hypothetical example] Long-term follow-up → biointerface model revision. Deliverables: updated model and traceable evidence. Acceptance: vascular biology, engineering and systems joint review. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "g4|p5": "[Hypothetical example] Real-world use and patient feedback → medical value assessment. Deliverables: combined patient-reported and functional outcomes. Acceptance: clinical and statistics review. The cycle is two weeks; hours are dedicated to interface work. Qualified personnel retain medical and clinical safety decisions.",
+        "p3|n5": "[Candidate interface] Thrombus and endothelial response → preclinical evaluation. Deliverables: biosafety evidence matrix and research boundaries. Acceptance: biology, clinical and ethics review.",
+        "m3|v4": "[Candidate interface] Impedance and signal drift → interface model. Deliverables: candidate mechanisms and independent validation plan. Acceptance: impedance alone is not equivalent to tissue response.",
+        "m5|v3": "[Candidate interface] Blood flow and patency evidence → risk model. Deliverables: risk levels, uncertainty and imaging evidence. Acceptance: clinical and imaging joint verification.",
+        "p3|t3": "[Candidate interface] Encapsulation materials → biosafety and reliability evaluation. Deliverables: material inventory, validation evidence and traceability. Acceptance: biology, materials and device experts agree.",
+        "p4|m5": "[Candidate interface] Risk model → clinical study eligibility evidence. Deliverables: evidence gaps and risk control list. Acceptance: independent review through applicable procedures; resource scores cannot replace clinical or ethics approval.",
+        "t1|p3": "[Candidate interface] Preclinical findings → stent design feedback. Deliverables: rationale for change and revalidation plan. Acceptance: intervention, engineering and risk leads sign off."
+      },
+      "needs": {
+        "p4|g2": 17,
+        "p5|v3": 16,
+        "g3|v4": 17,
+        "g4|m4": 20,
+        "m3|p5": 18,
+        "g4|p5": 14,
+        "p3|n5": 17,
+        "m3|v4": 17,
+        "m5|v3": 17,
+        "p3|t3": 18,
+        "p4|m5": 17,
+        "t1|p3": 17
+      },
+      "threshold": 3,
+      "Q": {
+        "g3|v4|k1": 3,
+        "g3|v4|k6": 4,
+        "g3|v4|k7": 4,
+        "g3|v4|k10": 3,
+        "g4|m4|k1": 4,
+        "g4|m4|k2": 3,
+        "g4|m4|k7": 4,
+        "g4|m4|k10": 4,
+        "g4|p5|k1": 4,
+        "g4|p5|k10": 4,
+        "p4|g2|k1": 4,
+        "p4|g2|k4": 3,
+        "p4|g2|k10": 4,
+        "p5|v3|k1": 4,
+        "p5|v3|k3": 4,
+        "p5|v3|k10": 4,
+        "m3|p5|k4": 4,
+        "m3|p5|k6": 4,
+        "m3|p5|k8": 4,
+        "m3|p5|k10": 3
+      },
+      "B": {
+        "g3|v4|f": 1,
+        "g3|v4|g": 1,
+        "g3|v4|h": 2,
+        "g4|m4|h": 1,
+        "g4|m4|g": 1,
+        "g4|m4|j": 2,
+        "g4|p5|a": 1,
+        "g4|p5|h": 1,
+        "g4|p5|j": 2,
+        "p4|g2|h": 1,
+        "p4|g2|j": 1,
+        "p4|g2|a": 2,
+        "p5|v3|a": 1,
+        "p5|v3|c": 1,
+        "p5|v3|j": 2,
+        "m3|p5|d": 1,
+        "m3|p5|h": 1,
+        "m3|p5|i": 2
+      },
+      "roles": {},
+      "selected": {},
+      "min_hours": 1.0,
+      "T_tau": {},
+      "T_node": {}
+    }
+  ],
+  "active": "s1",
+  "knowledge": [
+    {
+      "id": "k1",
+      "name": "Interventional medicine"
+    },
+    {
+      "id": "k2",
+      "name": "Neuroscience"
+    },
+    {
+      "id": "k3",
+      "name": "Neuroimaging"
+    },
+    {
+      "id": "k4",
+      "name": "Vascular biology"
+    },
+    {
+      "id": "k5",
+      "name": "Materials and mechanics"
+    },
+    {
+      "id": "k6",
+      "name": "Bioelectronics"
+    },
+    {
+      "id": "k7",
+      "name": "Signal algorithms"
+    },
+    {
+      "id": "k8",
+      "name": "Mathematical modeling"
+    },
+    {
+      "id": "k9",
+      "name": "Systems science"
+    },
+    {
+      "id": "k10",
+      "name": "Clinical statistics and ethics"
+    }
+  ],
+  "H": {
+    "a|k1": 5,
+    "a|k2": 3,
+    "a|k3": 4,
+    "a|k4": 3,
+    "a|k5": 2,
+    "a|k6": 2,
+    "a|k7": 1,
+    "a|k8": 2,
+    "a|k9": 2,
+    "a|k10": 3,
+    "b|k1": 2,
+    "b|k2": 5,
+    "b|k3": 3,
+    "b|k4": 2,
+    "b|k5": 1,
+    "b|k6": 2,
+    "b|k7": 4,
+    "b|k8": 4,
+    "b|k9": 3,
+    "b|k10": 2,
+    "c|k1": 3,
+    "c|k2": 3,
+    "c|k3": 5,
+    "c|k4": 2,
+    "c|k5": 2,
+    "c|k6": 1,
+    "c|k7": 2,
+    "c|k8": 3,
+    "c|k9": 2,
+    "c|k10": 2,
+    "d|k1": 3,
+    "d|k2": 2,
+    "d|k3": 2,
+    "d|k4": 5,
+    "d|k5": 3,
+    "d|k6": 3,
+    "d|k7": 1,
+    "d|k8": 3,
+    "d|k9": 2,
+    "d|k10": 3,
+    "e|k1": 2,
+    "e|k2": 1,
+    "e|k3": 2,
+    "e|k4": 3,
+    "e|k5": 5,
+    "e|k6": 4,
+    "e|k7": 2,
+    "e|k8": 4,
+    "e|k9": 3,
+    "e|k10": 2,
+    "f|k1": 2,
+    "f|k2": 3,
+    "f|k3": 2,
+    "f|k4": 3,
+    "f|k5": 4,
+    "f|k6": 5,
+    "f|k7": 4,
+    "f|k8": 3,
+    "f|k9": 3,
+    "f|k10": 2,
+    "g|k1": 1,
+    "g|k2": 3,
+    "g|k3": 2,
+    "g|k4": 1,
+    "g|k5": 2,
+    "g|k6": 4,
+    "g|k7": 5,
+    "g|k8": 4,
+    "g|k9": 3,
+    "g|k10": 2,
+    "h|k1": 4,
+    "h|k2": 4,
+    "h|k3": 3,
+    "h|k4": 4,
+    "h|k5": 3,
+    "h|k6": 5,
+    "h|k7": 3,
+    "h|k8": 3,
+    "h|k9": 4,
+    "h|k10": 3,
+    "i|k1": 2,
+    "i|k2": 3,
+    "i|k3": 2,
+    "i|k4": 3,
+    "i|k5": 3,
+    "i|k6": 3,
+    "i|k7": 4,
+    "i|k8": 5,
+    "i|k9": 5,
+    "i|k10": 3,
+    "j|k1": 4,
+    "j|k2": 2,
+    "j|k3": 2,
+    "j|k4": 3,
+    "j|k5": 1,
+    "j|k6": 1,
+    "j|k7": 3,
+    "j|k8": 3,
+    "j|k9": 3,
+    "j|k10": 5
+  }
+}
